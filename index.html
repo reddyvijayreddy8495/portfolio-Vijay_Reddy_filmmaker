@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cinematic portfolio of Reddy Vijay Kumar Reddy — Director, Filmmaker, Storyteller. Showreel, filmography, skills, experience, and contact."
+    />
+    <meta
+      name="keywords"
+      content="Reddy Vijay Kumar Reddy, filmmaker, assistant director, editor, showreel, short films, Music Killer"
+    />
+    <meta name="author" content="Reddy Vijay Kumar Reddy" />
+    <meta name="theme-color" content="#0B0B0B" />
+
+    <meta property="og:title" content="Reddy Vijay Kumar Reddy — Filmmaker Portfolio" />
+    <meta
+      property="og:description"
+      content="Cinematic portfolio: showreel, projects, skills, timeline, and contact."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/og-image.svg" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+
+    <title>Reddy Vijay Kumar Reddy | Filmmaker Portfolio</title>
+  </head>
+  <body>
+    <!-- Cinematic intro -->
+    <div class="intro" id="intro" aria-hidden="true">
+      <div class="intro__grain"></div>
+      <div class="intro__inner">
+        <div class="intro__mark">
+          <span class="intro__gold">NATU</span><span class="intro__white">CINEMA</span>
+        </div>
+        <div class="intro__line"></div>
+        <div class="intro__sub">Loading frames…</div>
+      </div>
+    </div>
+
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <header class="nav" id="top">
+      <a class="nav__brand" href="#top" aria-label="Go to top">
+        <span class="nav__brandDot"></span>
+        <span class="nav__brandText">Reddy Vijay Kumar Reddy</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#showreel">Showreel</a>
+        <a href="#projects">Filmography</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Timeline</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="assets/vijay-director-resume.pdf" download>
+          Download Resume
+        </a>
+        <button class="nav__menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile drawer -->
+    <aside class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer__panel">
+        <div class="drawer__top">
+          <div class="drawer__brand">Menu</div>
+          <button class="drawer__close" id="drawerClose" aria-label="Close menu">✕</button>
+        </div>
+        <nav class="drawer__links" aria-label="Mobile">
+          <a href="#about" data-drawer-link>About</a>
+          <a href="#showreel" data-drawer-link>Showreel</a>
+          <a href="#projects" data-drawer-link>Filmography</a>
+          <a href="#skills" data-drawer-link>Skills</a>
+          <a href="#experience" data-drawer-link>Timeline</a>
+          <a href="#achievements" data-drawer-link>Achievements</a>
+          <a href="#contact" data-drawer-link>Contact</a>
+          <a class="btn btn--ghost" href="assets/vijay-director-resume.pdf" download data-drawer-link>
+            Download Resume
+          </a>
+        </nav>
+      </div>
+      <button class="drawer__backdrop" id="drawerBackdrop" tabindex="-1" aria-hidden="true"></button>
+    </aside>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" aria-label="Hero">
+        <div class="hero__bg" aria-hidden="true">
+          <div class="hero__vignette"></div>
+          <div class="hero__noise"></div>
+          <div class="hero__lights"></div>
+        </div>
+
+        <div class="container hero__content">
+          <div class="hero__kicker reveal">FILMMAKER PORTFOLIO</div>
+
+          <h1 class="hero__title reveal">
+            Reddy <span class="gold">Vijay Kumar</span> Reddy
+          </h1>
+
+          <p class="hero__subtitle reveal">
+            <span class="type" id="typeTarget" aria-label="Roles"></span>
+            <span class="hero__subtitleStatic">Director | Actor | Editor | Script Writer | Content Creator</span>
+          </p>
+
+          <div class="hero__cta reveal">
+            <a class="btn btn--gold" href="#showreel">Watch Showreel</a>
+            <a class="btn btn--ghost" href="#contact">Contact Me</a>
+            <a class="btn btn--text" href="https://youtube.com/@natucinema" target="_blank" rel="noreferrer">
+              Visit YouTube ↗
+            </a>
+          </div>
+
+          <div class="hero__meta reveal">
+            <div class="pill"><span class="pill__dot"></span> Available for collaborations.</div>
+            <button class="audio" id="audioToggle" type="button" aria-pressed="false">
+              <span class="audio__icon" aria-hidden="true"></span>
+              <span class="audio__text">Music: Off</span>
+            </button>
+          </div>
+        </div>
+
+        <a class="scrollHint" href="#about" aria-label="Scroll to About">
+          <span class="scrollHint__line"></span>
+          <span class="scrollHint__text">Scroll</span>
+        </a>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about" aria-label="About">
+        <div class="container grid-2">
+          <div class="card card--glass reveal">
+            <div class="section__eyebrow">About</div>
+            <h2 class="section__title">Crafting stories with rhythm, light, and emotion.</h2>
+            <p class="section__lead">
+              Creative filmmaker with 2+ years experience, focused on cinematic storytelling, on-set execution,
+              and sharp edits that keep the audience locked in.
+            </p>
+
+            <div class="stats">
+              <div class="stat">
+                <div class="stat__num">7</div>
+                <div class="stat__label">Short Films</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num">1</div>
+                <div class="stat__label">Feature Film</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num gold">Music Killer</div>
+                <div class="stat__label">Released</div>
+              </div>
+            </div>
+
+            <div class="about__actions">
+              <a class="btn btn--gold" href="#projects">Explore Filmography</a>
+              <a class="btn btn--ghost" href="assets/vijay-director-resume.pdf" download>Download Resume</a>
+            </div>
+          </div>
+
+          <div class="about__profile reveal">
+            <div class="profileFrame">
+              <img
+                src="assets/profile-photo.png"
+                alt="Profile placeholder for Reddy Vijay Kumar Reddy"
+                loading="lazy"
+              />
+              <div class="profileFrame__badge">
+                <div class="profileFrame__badgeTitle">Director</div>
+                <div class="profileFrame__badgeSub">Editor, Actor</div>
+              </div>
+            </div>
+            <div class="miniCards">
+              <div class="miniCard">
+                <div class="miniCard__title">Style</div>
+                <div class="miniCard__text">Minimal • Premium • Cinematic</div>
+              </div>
+              <div class="miniCard">
+                <div class="miniCard__title">Focus</div>
+                <div class="miniCard__text">Direction • Editing • Script Writing</div>
+              </div>
+              <div class="miniCard">
+                <div class="miniCard__title">Tools</div>
+                <div class="miniCard__text">Premiere Pro • CapCut</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWREEL -->
+      <section class="section section--tight" id="showreel" aria-label="Showreel">
+        <div class="container">
+          <div class="sectionHead reveal">
+            <div>
+              <div class="section__eyebrow">Showreel</div>
+              <h2 class="section__title">Highlights. Frames. Moments.</h2>
+              <p class="section__lead">
+                Curated picks from the channel. Tap a thumbnail to open the video in a cinematic modal.
+              </p>
+            </div>
+            <a class="btn btn--ghost" href="https://youtube.com/@natucinema" target="_blank" rel="noreferrer">
+              Open Channel ↗
+            </a>
+          </div>
+
+          <div class="reelGrid">
+            <button class="reelCard reveal" data-video-id="EYD4BW2lKMk" type="button">
+              <img
+                src="https://i.ytimg.com/vi/EYD4BW2lKMk/hqdefault.jpg"
+                alt="Showreel video thumbnail 1"
+                loading="lazy"
+              />
+              <div class="reelCard__overlay">
+                <div class="reelCard__title">Music Killer</div>
+                <div class="reelCard__meta">Independent Film</div>
+              </div>
+              <span class="reelCard__play" aria-hidden="true">▶</span>
+            </button>
+            <button class="reelCard reveal" data-video-id="qoV7ydOSXlY" type="button">
+              <img
+                src="https://i.ytimg.com/vi/qoV7ydOSXlY/hqdefault.jpg"
+                alt="Showreel video thumbnail 2"
+                loading="lazy"
+              />
+              <div class="reelCard__overlay">
+                <div class="reelCard__title">Survival Killer</div>
+                <div class="reelCard__meta">Short Film</div>
+              </div>
+              <span class="reelCard__play" aria-hidden="true">▶</span>
+            </button>
+            <button class="reelCard reveal" data-video-id="TpoH61G2q_k" type="button">
+              <img
+                src="https://i.ytimg.com/vi/TpoH61G2q_k/hqdefault.jpg"
+                alt="Showreel video thumbnail 3"
+                loading="lazy"
+              />
+              <div class="reelCard__overlay">
+                <div class="reelCard__title">Evariki Telusu</div>
+                <div class="reelCard__meta">Short Film</div>
+              </div>
+              <span class="reelCard__play" aria-hidden="true">▶</span>
+            </button>
+            <button class="reelCard reveal" data-video-id="sxAtu8Ib01Q" type="button">
+              <img
+                src="https://i.ytimg.com/vi/sxAtu8Ib01Q/hqdefault.jpg"
+                alt="Showreel video thumbnail 4"
+                loading="lazy"
+              />
+              <div class="reelCard__overlay">
+                <div class="reelCard__title">Naa avedana</div>
+                <div class="reelCard__meta">Short Film</div>
+              </div>
+              <span class="reelCard__play" aria-hidden="true">▶</span>
+            </button>
+
+            <button class="reelCard reveal" data-video-id="atGQrnauMF8" type="button">
+              <img
+                src="https://i.ytimg.com/vi/atGQrnauMF8/hqdefault.jpg"
+                alt="Showreel video thumbnail 5"
+                loading="lazy"
+              />
+              <div class="reelCard__overlay">
+                <div class="reelCard__title">Engineer The Goat</div>
+                <div class="reelCard__meta">Short Film</div>
+              </div>
+              <span class="reelCard__play" aria-hidden="true">▶</span>
+            </button>
+
+            <button class="reelCard reveal" data-video-id="DcPvvFPnQ18" type="button">
+              <img
+                src="https://i.ytimg.com/vi/DcPvvFPnQ18/hqdefault.jpg"
+                alt="Showreel video thumbnail 6"
+                loading="lazy"
+              />
+              <div class="reelCard__overlay">
+                <div class="reelCard__title">Power Of Social Media</div>
+                <div class="reelCard__meta">Short Film</div>
+              </div>
+              <span class="reelCard__play" aria-hidden="true">▶</span>
+            </button>
+
+            <button class="reelCard reveal" data-video-id="6c7C7dpDu3Y" type="button">
+              <img
+                src="https://i.ytimg.com/vi/6c7C7dpDu3Y/hqdefault.jpg"
+                alt="Showreel video thumbnail 7"
+                loading="lazy"
+              />
+              <div class="reelCard__overlay">
+                <div class="reelCard__title">Nakem Teledhu</div>
+                <div class="reelCard__meta">Short Film</div>
+              </div>
+              <span class="reelCard__play" aria-hidden="true">▶</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS / FILMOGRAPHY -->
+      <section class="section" id="projects" aria-label="Projects">
+        <div class="container">
+          <div class="sectionHead reveal">
+            <div>
+              <div class="section__eyebrow">Projects</div>
+              <h2 class="section__title">Filmography</h2>
+              <p class="section__lead">
+                A selection of feature and short films. Premium cards with cinematic hover and depth.
+              </p>
+            </div>
+          </div>
+
+          <div class="projectsGrid">
+            <article class="projectCard projectCard--featured reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Independent Film • Highlight</div>
+                <h3 class="projectCard__title">Music Killer</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                In this Telugu independent film, a mysterious killer uses lethal high-frequency sound waves embedded in music to execute victims without leaving physical traces. The story unfolds as a detective uncovers a revenge plot rooted in a tragic past involving systemic betrayal and the wrongful labeling of innocent villagers as traitors.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 1:19:59</span>
+                <a class="link" href="https://youtu.be/EYD4BW2lKMk" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+
+            <article class="projectCard reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Short Film</div>
+                <h3 class="projectCard__title">Short Film 1 : Nakem Teledhu</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                This short film follows a group of roommates whose everyday apartment life is upended when a casual prank escalates into a series of tense, dramatic encounters.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 7:05</span>
+                <a class="link" href="https://youtu.be/6c7C7dpDu3Y" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+
+            <article class="projectCard reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Short Film</div>
+                <h3 class="projectCard__title">Short Film 2 : Naa avedana</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                The story of a young man who falls into the dangerous cycle of online betting and high-interest debt to maintain a superficial, high-status lifestyle.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 13:46</span>
+                <a class="link" href="https://youtu.be/sxAtu8Ib01Q" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+
+            <article class="projectCard reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Short Film</div>
+                <h3 class="projectCard__title">Short Film 3 : Evariki Telusu</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                Evariki Telusu is a dark Telugu short film exploring interconnected scams and friend betrayals. The story follows Arjun through a world of blackmail and fraud, ultimately forcing him to face his karma.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 13:28</span>
+                <a class="link" href="https://youtu.be/TpoH61G2q_k" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+
+            <article class="projectCard reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Short Film</div>
+                <h3 class="projectCard__title">Short Film 4 : Dark Days</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                Dark Days of 2025 is a Telugu short film about a vlogger who escapes a plane crash and a fatal stampede by mere chance. It highlights the unpredictability of life and the thin line between fate and survival.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 6:50</span>
+                <a class="link" href="https://youtu.be/xPh_geoY4XI" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+
+            <article class="projectCard reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Short Film</div>
+                <h3 class="projectCard__title">Short Film 5 : Power Of Social Media</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                After a politician's son leaks his sister's private videos, a man bypasses a corrupt system by using social media to spark a digital movement, exposing the truth and demanding justice.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 4:52</span>
+                <a class="link" href="https://youtu.be/DcPvvFPnQ18" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+
+            <article class="projectCard reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Short Film</div>
+                <h3 class="projectCard__title">Short Film 6 : The Survival Killer</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                A serial killer exploits social media to lure victims under the guise of hospitality, using emotional manipulation to evade a flawed police force. By masking his crimes behind a digital persona, he remains untouchable while continuing his deadly streak.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 11:44</span>
+                <a class="link" href="https://youtu.be/qoV7ydOSXlY" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+
+            <article class="projectCard reveal">
+              <div class="projectCard__top">
+                <div class="projectCard__tag">Short Film</div>
+                <h3 class="projectCard__title">Short Film 7 : Engineer The Goat</h3>
+                <div class="projectCard__meta">
+                  <span class="chip">Director</span>
+                  <span class="chip">Editor</span>
+                  <span class="chip">Writer</span>
+                  <span class="chip">Hero</span>
+                </div>
+              </div>
+              <p class="projectCard__desc">
+                Nagarjuna, an engineering student struggling with English, uses his love for movies and a friend's support to overcome his insecurities. Through creative self-improvement, he transforms into a confident professional, proving that determination leads to success.
+              </p>
+              <div class="projectCard__foot">
+                <span class="muted">Duration: 15:48</span>
+                <a class="link" href="https://youtu.be/atGQrnauMF8" target="_blank" rel="noreferrer">Watch ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section section--tight" id="skills" aria-label="Skills">
+        <div class="container">
+          <div class="sectionHead reveal">
+            <div>
+              <div class="section__eyebrow">Skills</div>
+              <h2 class="section__title">Creative + Technical</h2>
+              <p class="section__lead">A clean, modern layout with cinematic bars and icons.</p>
+            </div>
+          </div>
+
+          <div class="skillsGrid">
+            <div class="skillPanel reveal">
+              <div class="skillPanel__title">Creative Skills</div>
+              <div class="skillBar" data-level="92">
+                <div class="skillBar__head">
+                  <span>Script Writing</span><span class="skillBar__pct">92%</span>
+                </div>
+                <div class="skillBar__track"><div class="skillBar__fill"></div></div>
+              </div>
+              <div class="skillBar" data-level="90">
+                <div class="skillBar__head">
+                  <span>Direction</span><span class="skillBar__pct">90%</span>
+                </div>
+                <div class="skillBar__track"><div class="skillBar__fill"></div></div>
+              </div>
+              <div class="skillBar" data-level="84">
+                <div class="skillBar__head">
+                  <span>Acting</span><span class="skillBar__pct">84%</span>
+                </div>
+                <div class="skillBar__track"><div class="skillBar__fill"></div></div>
+              </div>
+            </div>
+
+            <div class="skillPanel reveal">
+              <div class="skillPanel__title">Technical Skills</div>
+              <div class="skillBar" data-level="88">
+                <div class="skillBar__head">
+                  <span>Adobe Premiere Pro</span><span class="skillBar__pct">88%</span>
+                </div>
+                <div class="skillBar__track"><div class="skillBar__fill"></div></div>
+              </div>
+              <div class="skillBar" data-level="82">
+                <div class="skillBar__head">
+                  <span>CapCut</span><span class="skillBar__pct">82%</span>
+                </div>
+                <div class="skillBar__track"><div class="skillBar__fill"></div></div>
+              </div>
+              <div class="skillBar" data-level="80">
+                <div class="skillBar__head">
+                  <span>Color / Pace / Sound</span><span class="skillBar__pct">80%</span>
+                </div>
+                <div class="skillBar__track"><div class="skillBar__fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE / TIMELINE -->
+      <section class="section" id="experience" aria-label="Experience">
+        <div class="container">
+          <div class="sectionHead reveal">
+            <div>
+              <div class="section__eyebrow">Experience</div>
+              <h2 class="section__title">Timeline</h2>
+              <p class="section__lead">A clean, premium timeline with subtle glow and motion.</p>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="timeItem reveal">
+              <div class="timeItem__dot"></div>
+              <div class="timeItem__body">
+                <div class="timeItem__top">
+                  <div class="timeItem__role">Director &amp; Editor — Short Films</div>
+                  <div class="timeItem__time">2023 – Present</div>
+                </div>
+                <div class="timeItem__desc">
+                  Led end-to-end production for multiple shorts: scripting, shot planning, on-set execution,
+                  edit, and delivery optimized for audience retention.
+                </div>
+              </div>
+            </div>
+
+            <div class="timeItem reveal">
+              <div class="timeItem__dot"></div>
+              <div class="timeItem__body">
+                <div class="timeItem__top">
+                  <div class="timeItem__role">Feature Film — “Music Killer”</div>
+                  <div class="timeItem__time">Released</div>
+                </div>
+                <div class="timeItem__desc">
+                  Contributed as Assistant Director and Editor, ensuring continuity, pacing, and cinematic flow
+                  from set to final cut.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section class="section section--tight" id="achievements" aria-label="Achievements">
+        <div class="container">
+          <div class="sectionHead reveal">
+            <div>
+              <div class="section__eyebrow">Achievements</div>
+              <h2 class="section__title">Recognition</h2>
+              <p class="section__lead">Wins, leadership, and creative milestones.</p>
+            </div>
+          </div>
+
+          <div class="badgeGrid">
+            <div class="badgeCard reveal">
+              <div class="badgeCard__icon">🏆</div>
+              <div class="badgeCard__title">Film Competition Wins</div>
+              <div class="badgeCard__text">Short films recognized in local film competitions and showcases.</div>
+              <div class="badgeList">
+                <a class="badgeList__item" href="https://drive.google.com/file/d/1pD62bhwmgEufUj3SJq1KCEc3l3Xswnu8/view" target="_blank" rel="noreferrer">
+                  Story Telling First Prize — Shore Fest 2025
+                </a>
+                <a class="badgeList__item" href="https://drive.google.com/file/d/1Jvuxo7wYbnEovCNas-bNKOhFU6mc-Mzy/view" target="_blank" rel="noreferrer">
+                  Second Prize in Short Film Competition — Shore Fest 2025
+                </a>
+                <a class="badgeList__item" href="https://drive.google.com/file/d/1ahQ-hhQb-JY-SceZRy6Q6IOq2DujihxP/view" target="_blank" rel="noreferrer">
+                  Second Prize in Script Writing — Shore Fest 2025
+                </a>
+                <a class="badgeList__item" href="https://drive.google.com/file/d/1EF6Y0dRTnoI2AVf9JPg4JpLzYxfXqCdj/view" target="_blank" rel="noreferrer">
+                  First Prize in Mono Acting — Prerana 2026
+                </a>
+                <a class="badgeList__item" href="https://drive.google.com/file/d/1EBX7ADx3rUmPW9netTZTjjEB9mSFMXPk/view" target="_blank" rel="noreferrer">
+                  First Prize in StandUp Comedy
+                </a>
+                <a class="badgeList__item" href="https://drive.google.com/file/d/1xIXdBpJBiEgi6awB0DeSZONYX8oI4rqI/" target="_blank" rel="noreferrer">
+                  First Prize in Short Film Competition — Digital Dialogue Mela
+                </a>
+              </div>
+            </div>
+            <div class="badgeCard reveal">
+              <div class="badgeCard__icon">🎭</div>
+              <div class="badgeCard__title">Theatre Leadership</div>
+              <div class="badgeCard__text">President Of Acting and Theater Club THAMASHAA, GITAM Bengaluru.</div>
+              <div class="badgeCard__text">Led teams, guided performances, and staged productions with discipline.</div>
+              <div class="badgeCard__text">Content Creator In Anchoring and Speaking Club.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact" aria-label="Contact">
+        <div class="container">
+          <div class="card card--glass reveal">
+            <div class="section__eyebrow">Contact</div>
+            <h2 class="section__title">Let’s build something cinematic.</h2>
+            <p class="section__lead">For collaborations, assistant direction, editing, and content creation.</p>
+
+            <div class="contactList">
+              <a class="contactItem" href="mailto:reddyvijayreddy8495@gmail.com">
+                <span class="contactItem__k">Email</span>
+                <span class="contactItem__v">reddyvijayreddy8495@gmail.com</span>
+              </a>
+              <a class="contactItem" href="tel:+917892853887">
+                <span class="contactItem__k">Phone</span>
+                <span class="contactItem__v">+91 7892853887</span>
+              </a>
+              <a
+                class="contactItem"
+                href="https://www.instagram.com/natu_cinema"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span class="contactItem__k">Instagram</span>
+                <span class="contactItem__v">@natu_cinema ↗</span>
+              </a>
+              <a
+                class="contactItem"
+                href="https://www.instagram.com/vijayy__reddyy"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span class="contactItem__k">Instagram</span>
+                <span class="contactItem__v">@vijayy__reddyy ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Reddy Vijay Kumar Reddy</div>
+          <div class="footer__muted">Director, Actor, Content Creator, Writer, Editor</div>
+        </div>
+        <div class="footer__right">
+          <a href="https://youtube.com/@natucinema" target="_blank" rel="noreferrer">YouTube</a>
+          <a href="https://www.instagram.com/natu_cinema" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="mailto:reddyvijayreddy8495@gmail.com">Email</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="container footer__bottomInner">
+          <span>© <span id="year"></span> Reddy Vijay Kumar Reddy</span>
+          <a href="#top" class="link">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Video modal -->
+    <div class="modal" id="videoModal" aria-hidden="true" role="dialog" aria-label="Video player">
+      <button class="modal__backdrop" id="modalBackdrop" type="button" aria-label="Close video"></button>
+      <div class="modal__panel" role="document">
+        <button class="modal__close" id="modalClose" type="button" aria-label="Close video">✕</button>
+        <div class="modal__frame">
+          <iframe
+            id="videoFrame"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- GSAP (animations) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="scripts/main.js" defer></script>
+  </body>
+</html>
